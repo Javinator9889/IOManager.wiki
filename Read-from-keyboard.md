@@ -16,4 +16,4 @@ This method **requieres** `saveVar` in order to know *what type of var you want 
 
 ### Usage
 
-![Read from keyboard](https://github.com/Javinator9889/IOManager/blob/master/pics/readKeyboard.png)
+![Read from keyboard](https://github.com/Javinator9889/IOManager/blob/master/pics/readKey.png)

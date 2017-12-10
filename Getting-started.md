@@ -2,6 +2,6 @@ When you are *creating your program*, you have to initialize your variables and 
 
 `IOManager <varName> = IOManager.initIO()`
 
-![initIO()](https://github.com/Javinator9889/IOManager/blob/master/initIO.png)
+![initIO()](https://github.com/Javinator9889/IOManager/blob/master/pics/output.png)
 
 With this already initialized, you can now *start using all methods* available in this class

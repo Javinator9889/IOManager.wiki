@@ -14,5 +14,5 @@ For this, we have some possible methods:
 * `createDir(String dirname)` | `void` - *creates dir and needed directories to be created*
 * `deleteDir(String dirname)` | `void` - *deletes directories and their content*
 * `deleteFile(String filename)` | `void` - *delete specified file*
-* `moveFilesDirs(String originPath, String destinationPath, boolean replaceExisting)` | `void` - *move all files and directories from `originPath` to `destinationPath`*.
-* `copyFilesDirs(String originPath, String destinationPath, boolean replaceExisting)` | `void` - *copy all files and directories from `originPath`to `destinationPath`*.
+* `moveFilesDirs(String originPath, String destinationPath, boolean replaceExisting)` | `void` - *move all files and directories from* `originPath` *to* `destinationPath`.
+* `copyFilesDirs(String originPath, String destinationPath, boolean replaceExisting)` | `void` - *copy all files and directories from* `originPath` *to* `destinationPath`*.
